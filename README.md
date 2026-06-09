@@ -4,7 +4,7 @@ Hei! Dette er mitt første GitHub-prosjekt.
 
 ## Om prosjektet
 
-Dette prosjektet er laget for å lære hvordan GitHub fungere.
+Dette prosjektet er laget for å lære hvordan GitHub fungerer.
 Målet er å forstå hva et repo er, og hvordan man sender inn en PR.
 
 ## Hvorfor GitHub?
